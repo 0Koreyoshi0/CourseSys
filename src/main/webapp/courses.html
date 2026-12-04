@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>可选课程 - 选课系统</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="courses-page">
+
+<div class="wrap">
+
+  <header>
+    <div class="headline">
+      <h1>可选课程</h1>
+      <div id="toast"></div>
+    </div>
+    <div class="who">
+      <span id="whoName">已登录</span>
+      <a id="logoutLink" href="index.html">返回登录页</a>
+    </div>
+  </header>
+
+  <div class="panel">
+    <table>
+      <thead>
+        <tr>
+          <th style="width:90px">课程编号</th>
+          <th>课程名称</th>
+          <th style="width:100px">教师姓名</th>
+          <th style="width:60px">学分</th>
+          <th style="width:70px">容量</th>
+          <th style="width:90px">剩余名额</th>
+        </tr>
+      </thead>
+      <tbody id="courseRows">
+        <tr><td colspan="6" class="empty">加载中…</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<script src="js/courses.js"></script>
+</body>
+</html>

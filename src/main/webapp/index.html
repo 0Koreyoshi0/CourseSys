@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录 · 选课系统</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body class="login-page">
+
+<div class="card">
+
+  <div class="brand">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="4" y="10.5" width="16" height="10.5" rx="2.4"/>
+        <path d="M8 10.5V7.2a4 4 0 0 1 8 0v3.3"/>
+        <path d="M12 14.6v2.4"/>
+      </svg>
+    </div>
+    <h1>选课系统</h1>
+    <p>Course Selection System</p>
+  </div>
+
+  <div id="error" class="error" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 7.6v5.2"/>
+      <path d="M12 16.2h.01"/>
+    </svg>
+    <span id="errorText"></span>
+  </div>
+
+  <form id="loginForm" novalidate>
+    <div class="field">
+      <label for="studentId">学号</label>
+      <input type="text" name="studentId" id="studentId"
+             placeholder="请输入学号" autocomplete="username" required>
+    </div>
+    <div class="field">
+      <label for="password">密码</label>
+      <input type="password" name="password" id="password"
+             placeholder="请输入密码" autocomplete="current-password" required>
+    </div>
+    <button type="submit" class="submit" id="submitBtn">登 录</button>
+  </form>
+
+  <p class="foot">Java Web · Servlet · Tomcat</p>
+</div>
+
+<script src="js/login.js"></script>
+</body>
+</html>
